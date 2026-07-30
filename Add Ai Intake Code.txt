@@ -1,0 +1,14 @@
+## Goal
+Implement express POST endpoint `/api/tickets` in `src/routes/tickets.ts`.
+
+## Context
+- Tech Stack: Node.js, Express, TypeScript, Zod, Jest.
+- Existing File: `src/routes/tickets.ts` (currently empty).
+- Acceptance Criteria:
+  1. Validate incoming body with Zod: title (string, min 5), description (string, min 10), category (enum: HR, IT, Ops), requesterId (string).
+  2. If validation fails, return 400 status with JSON `{ success: false, errors: [...] }`.
+  3. Do NOT connect to DB yet; mock response with 201 status `{ success: true, ticketId: "HDL-MOCK-1" }`.
+
+## Constraints
+- Do not introduce new npm packages.
+- Do not modify existing middleware in `src/middleware/auth.ts`.
