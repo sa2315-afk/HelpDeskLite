@@ -1,0 +1,14 @@
+#Work Item \  HDL-201 (From Day 2 Sprint 1: Lifecycle & Assignment Engine) 
+#Title \ Auto-Escalation & Priority
+
+#Purpose \ Automatically elevate ticket priority to HIGH and flag for manager review when an open request remains unassigned past the SLA threshold (24 hours), resolving SLA breach visibility gaps. 
+
+#Expected Behavior \ 1. Query tickets in OPEN state created $> 24\text{ hrs}$ ago with assignedTo == null. 
+                    2. Mutate ticket priority to HIGH and append an system audit log entry (SLA_BREACH_ESCALATED).
+                    3. Dispatch notification event to team lead.
+
+#Affected Modules \ • src/services/escalation.ts (Core)
+                    • src/routes/tickets.ts (API)
+                    • src/tests/escalation.test.ts (Unit/Integration)
+
+#Verification Evidence \ Automated unit test suite run, Jest coverage report ($> 90\%$), mock logger output, and API response payload inspection.

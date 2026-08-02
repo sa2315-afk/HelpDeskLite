@@ -1,0 +1,4 @@
+feat(escalation): implement SLA breach check service
+
+Description: Add checkAndEscalateSLA BreachedTickets() service method to query unassigned, 
+             tickets older than 24 hours and elevate priority to HIGH.

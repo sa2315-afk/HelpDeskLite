@@ -1,0 +1,4 @@
+#test(escalation): add unit tests for SLA breach and state mutations
+
+Description: Add unit tests verifying priority elevation, audit log generation, and edge cases 
+             (e.g., tickets already assigned or resolved are ignored).
